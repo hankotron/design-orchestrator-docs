@@ -87,7 +87,7 @@ main{max-width:1200px;margin:auto;padding:56px 48px 40px}
 .eyebrow-number{border-right:1px solid var(--accent)}
 .eyebrow-label{color:var(--ink)}
 .updated{font-family:var(--mono);color:var(--muted);font-size:12px}
-h1{font-family:var(--serif);font-weight:700;font-optical-sizing:auto;font-size:clamp(44px,5.4vw,76px);line-height:1.02;letter-spacing:-.025em;white-space:pre-line;margin:40px 0 24px;max-width:18ch;color:var(--ink)}
+h1{font-family:var(--serif);font-weight:900;font-optical-sizing:auto;font-size:clamp(44px,5.4vw,76px);line-height:1.02;letter-spacing:-.025em;white-space:pre-line;margin:40px 0 24px;max-width:18ch;color:var(--ink)}
 .lede{color:var(--ink-2);font-size:20px;line-height:1.55;max-width:34em;margin:0;letter-spacing:-.005em}
 
 /* Overview strip: Geist-style shared-border cells */
