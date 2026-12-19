@@ -1,12 +1,12 @@
-/* Geist fonts are vendored locally (SIL OFL, see fonts/OFL.txt). No external font requests. */
+/* Fonts are vendored locally (SIL OFL, see fonts/OFL-*.txt). No external font requests. */
 @font-face{font-family:'Geist';src:url('./fonts/Geist-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
 @font-face{font-family:'Geist Mono';src:url('./fonts/GeistMono-Variable.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:'Geist Serif';src:url('./fonts/GeistSerifVF.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url('./fonts/SourceSerif4-Variable.woff2') format('woff2');font-weight:200 900;font-style:normal;font-display:swap}
 
 /* Tokens. Neutral greys from Geist and Linear; one blue accent from Increment. */
 :root{
   --sans:'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  --serif:'Geist Serif',Georgia,'Times New Roman',serif;
+  --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
   --mono:'Geist Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   --bg:#fafafa;--surface:#ffffff;--raised:#f2f2f2;
   --line:#ebebeb;--line-strong:#d9d9d9;
@@ -87,7 +87,7 @@ main{max-width:1200px;margin:auto;padding:56px 48px 40px}
 .eyebrow-number{border-right:1px solid var(--accent)}
 .eyebrow-label{color:var(--ink)}
 .updated{font-family:var(--mono);color:var(--muted);font-size:12px}
-h1{font-family:var(--serif);font-weight:700;font-size:clamp(44px,5.4vw,76px);line-height:1.02;letter-spacing:-.03em;white-space:pre-line;margin:40px 0 24px;max-width:18ch;color:var(--ink)}
+h1{font-family:var(--serif);font-weight:900;font-optical-sizing:auto;font-size:clamp(44px,5.4vw,76px);line-height:1.02;letter-spacing:-.025em;white-space:pre-line;margin:40px 0 24px;max-width:18ch;color:var(--ink)}
 .lede{color:var(--ink-2);font-size:20px;line-height:1.55;max-width:34em;margin:0;letter-spacing:-.005em}
 
 /* Overview strip: Geist-style shared-border cells */
@@ -122,7 +122,7 @@ section+section{border-top:1px dashed var(--line-strong)}
 .section-heading{display:flex;flex-direction:column;gap:12px;margin-bottom:20px}
 .section-heading>span{font-family:var(--mono);font-size:12px;color:var(--accent-ink);letter-spacing:.04em}
 .section-heading>span::before{content:'';display:block;width:56px;height:3px;background:var(--accent);margin-bottom:14px}
-h2{font-family:var(--serif);font-size:32px;line-height:1.15;font-weight:700;letter-spacing:-.025em;margin:0;max-width:24ch}
+h2{font-family:var(--serif);font-size:32px;line-height:1.15;font-weight:700;letter-spacing:-.015em;margin:0;max-width:24ch}
 section>p{font-size:17px;line-height:1.7;color:var(--ink-2);margin:0 0 18px;max-width:68ch}
 
 /* Cards: shared-border grid, no floating boxes */
@@ -169,7 +169,7 @@ h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:0 0 8px;line-he
   .breadcrumb{display:none}.header-actions{margin-left:auto}.private{display:none}
   main{padding:32px 20px}
   .topline{flex-direction:column;align-items:flex-start;gap:12px}
-  h1{font-size:44px;margin-top:28px}
+  h1{font-size:40px;margin-top:28px}
   .lede{font-size:18px}
   .overview-strip{grid-template-columns:1fr 1fr}
   .overview-strip>div:last-child{grid-column:1/-1;border-left:0;border-top:1px solid var(--line)}
